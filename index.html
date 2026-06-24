@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:white;
+    height:100vh;
+    overflow:hidden;
+}
+
+.page{
+    width:100%;
+    height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+}
+
+.active{
+    display:flex;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.typing{
+    font-size:1.3rem;
+    max-width:700px;
+    min-height:80px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    font-size:1rem;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+input{
+    padding:12px;
+    width:250px;
+    border:none;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+    0%,100%{opacity:.2;}
+    50%{opacity:1;}
+}
+
+.letter-box{
+    background:
+    linear-gradient(
+        rgba(255,255,255,0.08),
+        rgba(0,0,0,0.02)
+    ),
+    #f4e8c1;
+}
+
+.letter-box{
+width: 85%;
+max-width: 850px;
+max-height: 85vh;
+overflow-y: auto;
+
+```
+background: #f5ecd7; /* old paper beige */
+color: #4a3f35;
+
+padding: 50px;
+border-radius: 8px;
+
+box-shadow:
+    0 15px 35px rgba(0,0,0,0.25),
+    inset 0 0 30px rgba(255,255,255,0.4);
+
+border: 1px solid #d8c7a0;
+
+font-family: "Georgia", serif;
+line-height: 2;
+text-align: justify;
+
+position: relative;
+```
+
+}
+
+/* Slight paper aging effect */
+.letter-box::before{
+content:"";
+position:absolute;
+inset:0;
+background:
+radial-gradient(circle at top left,
+rgba(255,255,255,0.4),
+transparent 30%),
+radial-gradient(circle at bottom right,
+rgba(0,0,0,0.05),
+transparent 35%);
+pointer-events:none;
+}
+
+.letter-box h2{
+text-align:center;
+margin-bottom:25px;
+color:#6b4f3b;
+font-family:"Times New Roman", serif;
+letter-spacing:1px;
+}
+
+
+
+
+.signature{
+    text-align:right;
+    margin-top:30px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Welcome Page -->
+<div class="page active" id="welcome">
+
+<h1>Hey Love ❤️</h1>
+
+<div class="typing" id="typing"></div>
+
+<button onclick="showPassword()">
+✨ Open this....
+</button>
+
+</div>
+
+<!-- Password Page -->
+<div class="page" id="passwordPage">
+<h1>🔒 Locked Until...</h1>
+<p>You enter the date of our unforgettable day ❤️</p>
+<p>Enter our special password ❤️</p>
+
+<input type="password" id="password">
+
+<button onclick="checkPassword()">
+Open Letter
+</button>
+
+</div>
+
+<!-- Letter Page -->
+<div class="page" id="letterPage">
+
+<div class="letter-box">
+
+
+
+<p>
+    <h2>My Love❤️</h2>
+<p style="text-align:right; margin-bottom:25px;">
+23 June 2026
+</p>
+
+
+<p>
+    Saratheeeee, adyam nthokyo kure type cheyth pne motham delete cheyth.Eyal eppozhum kode ondalo pne kazhnja karyam
+    veendum paranj bore akkandalo.ennalum miss cheyumpozho enne orth vishamakimpozho pettn ene kitti illankilo sankdm akulae?
+    athina ith. I wanted to leave you with something that you can always come back to whenever you miss me. 
+    This is the first time we are going to be this far apart ath orkumpo sankdm akunond pne samadanikum oru nalla karythin allae.
+    adyam namuk 2 perkm bhudimutt ayrikm ennalum bhudimutt marilla but sheelam akum evde vechum namml ennum kanarillarnlo.
+    pne ake preshnam onn kananm nale varavonn choiknm patilla varanm pattila ath ozhichal baki ellam pazhe pole ayrikanm.
+    I know there will be days when I miss u, your messages, your voice, 
+    and all the little things that make my day happier.
+</p>
+<p>
+    Evde vech oronn paranj cheyypikum pole pattillayrikum but promise me you'll take care of yourself. 
+    Correct tymil food kazhknm,health noknm both physically and mentally. Physically vayynki athinollath u cheyyanm mentally ok allenkil
+    nte adth varanm. Never think or feel you are alone. whenever u miss me ,Just send me a text, 
+call me, or tell me how you're feeling. No matter how busy I am, I will always make time for you. 
+You have me—always. My love, my prayers, my support 
+be with you wherever you go.</p>
+<p>Even though distance will separate us physically, let's never allow it to create 
+distance between our hearts. Let's love and care each other better every day . 
+I pray to God that no long-distance challenges, misunderstandings, or circumstances ever become stronger than the love we have. 
+Eni nthenkilum preshnm ondayalum annu thanne paranj theerkanm. Oru dvsm samsarikan pattilnkilm gap avand nokknm.</p>
+<p>
+    Oru diary ezhuthunnath pole ellam ennod paraynam. I want to know each and every thing happening in your life even it is good or bad
+    Njan vishamikum enn karuthi onnm paraynd erikaruth </p>
+  <p>Enne orthit bhayngra vishumum varuvane ,thirich varunna a oru dvsathe kurich orkanm athin vendi kath eriknm.
+     Vtl njn strong ayt thanne fight cheyyum achn oru dvsm sammathikm cheyyum.Let's manifest all these, our wedding and a life together.
+     nammude 11.11 manifestation eni orumich nadakkvn thonunilla ennalum prathikanm. and  Also, we still have so many unfinished adventures 
+     waiting for us. Our Fort Kochi trip isn't complete yet, and there are so many plans, dreams, and memories left for us to create together.
+      We still have a lifetime of moments waiting for us.</p> 
+      <p>
+
+      Most importantly, never lose hope. Keep faith in God,keep faith in us, and pray every day. No matter how far apart we are, I truly believe that what is meant
+       for us will always find its way back to us. Until then, carry my love with you wherever you go, just as
+        I will carry yours with me every day. You are loved. You are missed. And you are worth every mile between
+         us. <b> Lets count down from 2 years until we meet again</b>
+</p>
+
+
+</p>
+
+<div class="signature">
+I love you. Always and forever. ❤️
+Forever Yours ❤️<br>
+Devika
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+// Stars
+for(let i=0;i<150;i++){
+let star=document.createElement("div");
+star.classList.add("star");
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+star.style.animationDelay=Math.random()*3+"s";
+document.body.appendChild(star);
+}
+
+// Typing Text
+const texts=[
+"Before you fly away...",
+"There are a few things I want you to carry with you...",
+"Not in your suitcase...",
+"But in your heart ❤️"
+];
+
+let textIndex=0;
+let charIndex=0;
+
+function typeWriter(){
+
+if(textIndex>=texts.length) return;
+
+if(charIndex<texts[textIndex].length){
+
+document.getElementById("typing").innerHTML+=texts[textIndex].charAt(charIndex);
+
+charIndex++;
+
+setTimeout(typeWriter,70);
+
+}
+else{
+
+setTimeout(()=>{
+
+document.getElementById("typing").innerHTML="";
+
+textIndex++;
+charIndex=0;
+
+if(textIndex<texts.length){
+typeWriter();
+}
+
+},1800);
+
+}
+
+}
+
+typeWriter();
+
+function showPassword(){
+
+document.getElementById("welcome").classList.remove("active");
+document.getElementById("passwordPage").classList.add("active");
+
+}
+
+function checkPassword(){
+
+let correctPassword="28052026"; // Change this
+
+let entered=document.getElementById("password").value;
+
+if(entered===correctPassword){
+
+document.getElementById("passwordPage").classList.remove("active");
+document.getElementById("letterPage").classList.add("active");
+
+}
+else{
+alert("Wrong password ❤️");
+}
+
+}
+
+</script>
+
+</body>
+</html>
